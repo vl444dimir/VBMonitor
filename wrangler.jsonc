@@ -1,0 +1,26 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "stw-vbucks-bot",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-12-01",
+  "kv_namespaces": [
+    {
+      "binding": "VBUCKS_CACHE",
+      "id": "86b2c4c0626642c1a9fd0d039ae95aee"
+    }
+  ],
+  "triggers": {
+    "crons": ["5 0 * * *"]
+  },
+  "observability": {
+    "enabled": true,
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1
+    },
+    "traces": {
+      "enabled": true,
+      "head_sampling_rate": 0.01
+    }
+  }
+}
